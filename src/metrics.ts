@@ -9,10 +9,6 @@ export function increment(name: keyof typeof counters, amount = 1): void {
   counters[name] = (counters[name] || 0) + amount;
 }
 
-export function get(name: keyof typeof counters): number {
-  return counters[name] || 0;
-}
-
 export function toPrometheus(version: string): string {
   const lines: string[] = [];
 

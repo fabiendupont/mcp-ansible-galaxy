@@ -235,8 +235,6 @@ export class LocalSource implements Source {
         name: entry,
         description: `Local role: ${entry}`,
         latest_version: "local",
-        download_count: 0,
-        deprecated: false,
       });
     }
     return results;

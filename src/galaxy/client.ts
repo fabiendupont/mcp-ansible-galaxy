@@ -139,7 +139,6 @@ export async function searchCollections(
         version: string;
         description: string;
       };
-      is_deprecated: boolean;
     }>;
   };
 
@@ -158,8 +157,6 @@ export async function searchCollections(
         name: cv.name,
         description: cv.description || "",
         latest_version: cv.version,
-        download_count: 0,
-        deprecated: entry.is_deprecated,
       };
     });
 }

@@ -3,8 +3,6 @@ export interface CollectionSummary {
   name: string;
   description: string;
   latest_version: string;
-  download_count: number;
-  deprecated: boolean;
 }
 
 export interface CollectionContent {
@@ -51,14 +49,3 @@ export interface RoleSpec {
   };
 }
 
-export interface CollectionGrade {
-  namespace: string;
-  name: string;
-  grade: string;
-  module_return_score: number;
-  role_output_score: number;
-  modules_total: number;
-  modules_with_contains: number;
-  roles_total: number;
-  roles_with_output_specs: number;
-}
